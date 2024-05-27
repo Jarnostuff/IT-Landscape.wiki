@@ -1,3 +1,23 @@
+# Wat is MongoDB?
+
+MongoDB is een open-source NoSQL-database die wordt gebruikt voor het opslaan van grote hoeveelheden gegevens in een flexibele, schaalbare manier. In tegenstelling tot traditionele relationele databases, zoals MySQL of PostgreSQL, slaat MongoDB gegevens op in documenten met een JSON-achtig formaat, genaamd BSON (Binary JSON). Dit maakt het zeer geschikt voor het omgaan met ongestructureerde of semi-gestructureerde gegevens.
+
+## Voordelen van MongoDB
+
+* **Flexibiliteit**: Omdat MongoDB schema-loos is, kan het gemakkelijk omgaan met veranderende gegevensstructuren zonder dat er migraties nodig zijn.
+* **Schaalbaarheid**: MongoDB is ontworpen om horizontaal te schalen, wat betekent dat het gemakkelijk kan groeien door meer servers toe te voegen.
+* **Hoge prestaties**: Door zijn ontwerp kan MongoDB zeer snelle lees- en schrijfprestaties leveren, zelfs bij grote hoeveelheden gegevens.
+* **Geavanceerde functies**: MongoDB biedt veel geavanceerde functies zoals ad-hoc queries, indexing, en aggregatie-frameworks die krachtige data-analyse en manipulatie mogelijk maken.
+
+## Gebruiksscenario's
+
+MongoDB wordt vaak gebruikt in scenario's waar traditionele relationele databases tekortschieten, zoals:
+
+* **Big Data**: Voor het opslaan en verwerken van grote hoeveelheden ongestructureerde of semi-gestructureerde gegevens.
+* **Real-Time Analyses**: Voor snelle en flexibele data-analyse toepassingen.
+* **Content Management**: Voor systemen die met dynamische en ongestructureerde content omgaan, zoals content management systemen (CMS).
+* **Internet of Things (IoT)**: Voor het beheren van de grote hoeveelheden data die worden gegenereerd door IoT-apparaten.
+
 # Stappen om een MongoDB-database op te zetten met Docker Compose
 
 ## 1. Maak een nieuwe directory voor je MongoDB project
