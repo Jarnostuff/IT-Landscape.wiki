@@ -182,27 +182,27 @@ Open je webbrowser en ga naar http://localhost:8080. Je zou de WordPress install
 
 Als je problemen ondervindt bij het opstarten van je WordPress-site met Docker, zijn er tal van bronnen beschikbaar om je te helpen. Hier zijn enkele nuttige links en gemeenschappen:
 
-### Officiële Documentatie
+## Officiële Documentatie
 - **[WordPress Codex](https://codex.wordpress.org/)**: De officiële WordPress-documentatie biedt uitgebreide informatie over het gebruik van WordPress.
 - **[Docker WordPress Documentation](https://hub.docker.com/_/wordpress)**: De officiële documentatie voor het gebruik van WordPress met Docker.
 - **[Docker Documentation](https://docs.docker.com/)**: De officiële Docker-documentatie biedt gedetailleerde instructies en handleidingen.
 
-### Gemeenschappen en Forums
+## Gemeenschappen en Forums
 - **[WordPress Support Forums](https://wordpress.org/support/forums/)**: Een geweldige plek om hulp te vragen en te zoeken naar oplossingen voor problemen.
 - **[Stack Overflow - WordPress](https://stackoverflow.com/questions/tagged/wordpress)**: Voor WordPress-specifieke vragen.
 - **[Stack Overflow - Docker](https://stackoverflow.com/questions/tagged/docker)**: Voor Docker-specifieke vragen.
 - **[Docker Community Forums](https://forums.docker.com/)**: Voor specifieke vragen over Docker.
 
-### Tutorials en Artikelen
+## Tutorials en Artikelen
 - **[DigitalOcean WordPress Docker Tutorial](https://www.digitalocean.com/community/tutorials/how-to-set-up-wordpress-with-docker-compose)**: Biedt tutorials en artikelen over het installeren en configureren van WordPress met Docker.
 - **[How-To Geek - WordPress](https://www.howtogeek.com/topics/wordpress/)**: Heeft nuttige gidsen en tutorials voor WordPress.
 - **[How-To Geek - Docker](https://www.howtogeek.com/topics/docker/)**: Heeft nuttige gidsen en tutorials voor Docker.
 
-### YouTube Tutorials
+## YouTube Tutorials
 - Zoek naar videotutorials over het opzetten van WordPress met Docker. Video's kunnen vaak een visuele en stapsgewijze handleiding bieden.
 - **[YouTube Search - WordPress Docker Setup](https://www.youtube.com/results?search_query=wordpress+docker+setup)**
 
-### Boeken en Cursussen
+## Boeken en Cursussen
 - **[Udemy - WordPress](https://www.udemy.com/topic/wordpress/)**: Online cursussen over WordPress.
 - **[Udemy - Docker](https://www.udemy.com/topic/docker/)**: Online cursussen over Docker.
 - **[LinkedIn Learning - WordPress](https://www.linkedin.com/learning/topics/wordpress)**: Professionele cursussen over WordPress.
