@@ -239,11 +239,6 @@ Als je problemen ondervindt bij het opstarten van je WordPress-site met Docker, 
 - **[Stack Overflow - Docker](https://stackoverflow.com/questions/tagged/docker)**: Voor Docker-specifieke vragen.
 - **[Docker Community Forums](https://forums.docker.com/)**: Voor specifieke vragen over Docker.
 
-## Tutorials en Artikelen
-- **[DigitalOcean WordPress Docker Tutorial](https://www.digitalocean.com/community/tutorials/how-to-set-up-wordpress-with-docker-compose)**: Biedt tutorials en artikelen over het installeren en configureren van WordPress met Docker.
-- **[How-To Geek - WordPress](https://www.howtogeek.com/topics/wordpress/)**: Heeft nuttige gidsen en tutorials voor WordPress.
-- **[How-To Geek - Docker](https://www.howtogeek.com/topics/docker/)**: Heeft nuttige gidsen en tutorials voor Docker.
-
 ## YouTube Tutorials
 - Zoek naar videotutorials over het opzetten van WordPress met Docker. Video's kunnen vaak een visuele en stapsgewijze handleiding bieden.
 - **[YouTube Search - WordPress Docker Setup](https://www.youtube.com/results?search_query=wordpress+docker+setup)**
