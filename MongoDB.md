@@ -20,7 +20,7 @@ New-Item -Path . -Name "docker-compose.yml" -ItemType "File"
 ```
 
 ## 3. Voeg de MongoDB configuratie toe aan het Docker Compose bestand
-Open het docker-compose.yml bestand in een teksteditor (bijvoorbeeld Notepad of VSCode) en voeg de volgende configuratie toe:
+Open het `docker-compose.yml` bestand in een teksteditor (bijvoorbeeld Notepad of VSCode) en voeg de volgende configuratie toe:
 ```yaml
 version: '3.1'
 
@@ -62,7 +62,7 @@ docker ps
 ```
 
 ## 5. Verifieer de MongoDB installatie
-Om te verifiëren dat MongoDB correct draait, kun je een MongoDB client gebruiken, zoals mongo shell of een GUI-tool zoals MongoDB Compass. Voor de mongo shell kun je het volgende commando in PowerShell gebruiken:
+Om te verifiëren dat MongoDB correct draait, kun je een MongoDB client gebruiken, zoals `mongo` shell of een GUI-tool zoals MongoDB Compass. Voor de `mongo` shell kun je het volgende commando in PowerShell gebruiken:
 
 ```powershell
 # Start een interactieve shell sessie binnen de MongoDB container
