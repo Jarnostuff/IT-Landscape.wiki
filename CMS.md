@@ -104,38 +104,84 @@ new-Item -Path . -Name "docker-compose.yml" -ItemType "File"
 Open het docker-compose.yml bestand met een teksteditor naar keuze (bijv. Notepad, VSCode) en voeg de volgende inhoud toe:
 
 ```yml
+# Dit specificeert de versie van het Docker Compose-bestand. Versie 3.1 wordt hier gebruikt, wat enkele features en mogelijkheden van Docker Compose 3.x bevat.
 version: '3.1'
 
+# De services sectie definieert de verschillende containers die door Docker Compose zullen worden opgestart. In dit geval zijn er twee services: wordpress en db.
 services:
 
   wordpress:
+    # Dit geeft aan welke Docker image gebruikt moet worden voor deze service. Hier wordt de laatste versie van de officiële WordPress image gebruikt.
     image: wordpress:latest
+    # Dit zorgt ervoor dat de container automatisch opnieuw wordt opgestart als deze crasht of als Docker opnieuw wordt gestart.
     restart: always
+    # Dit map de poort 80 van de container (standaard HTTP-poort) naar poort 8080 van de hostmachine. Je kunt dus de WordPress website bereiken via http://localhost:8080.
     ports:
       - 8080:80
     environment:
+      # Geeft aan dat de database host de service db is, die hieronder wordt gedefinieerd.
       WORDPRESS_DB_HOST: db
+
+      # De database gebruikersnaam.
       WORDPRESS_DB_USER: exampleuser
+
+      # Het wachtwoord voor de database gebruiker.
       WORDPRESS_DB_PASSWORD: examplepass
+
+      # De naam van de database die WordPress zal gebruiken.
       WORDPRESS_DB_NAME: exampledb
+
+    # Hiermee wordt een volume gekoppeld aan de container. De map /var/www/html in de container wordt gekoppeld aan een Docker volume genaamd wordpress-data op de hostmachine. Dit zorgt ervoor dat de data persistent is en niet verloren gaat als de container opnieuw wordt gestart.
     volumes:
       - wordpress-data:/var/www/html
 
   db:
+    # Dit geeft aan welke Docker image gebruikt moet worden voor deze service. Hier wordt versie 5.7 van de officiële MySQL image gebruikt.
     image: mysql:5.7
+
+    # Dit zorgt ervoor dat de container automatisch opnieuw wordt opgestart als deze crasht of als Docker opnieuw wordt gestart.
     restart: always
+
     environment:
+
+      # De naam van de database die wordt aangemaakt bij het opstarten van de MySQL container.
       MYSQL_DATABASE: exampledb
+
+      # De database gebruikersnaam die wordt aangemaakt.
       MYSQL_USER: exampleuser
+
+      # Het wachtwoord voor de database gebruiker.
       MYSQL_PASSWORD: examplepass
+
+      # Het wachtwoord voor de root gebruiker van de MySQL database.
       MYSQL_ROOT_PASSWORD: rootpassword
+
+    # Hiermee wordt een volume gekoppeld aan de container. De map /var/lib/mysql in de container wordt gekoppeld aan een Docker volume genaamd db-data op de hostmachine. Dit zorgt ervoor dat de database gegevens persistent zijn en niet verloren gaan als de container opnieuw wordt gestart.
     volumes:
       - db-data:/var/lib/mysql
 
+# Deze sectie definieert de named volumes wordpress-data en db-data. Deze volumes worden gebruikt om persistente opslag te bieden voor de wordpress en db services.
 volumes:
   wordpress-data:
   db-data:
 ```
+### Samenvatting van wat er gebeurt
+
+1. WordPress container:
+
+* Een WordPress container wordt opgestart en geconfigureerd om verbinding te maken met een MySQL database.
+* De container luistert op poort 80 intern, maar is toegankelijk op poort 8080 van de host.
+* De WordPress bestanden worden opgeslagen in het wordpress-data volume.
+
+2. MySQL container:
+
+* Een MySQL container wordt opgestart en geconfigureerd met een database (exampledb), een gebruiker (exampleuser) en de bijbehorende wachtwoorden.
+* De MySQL data wordt opgeslagen in het db-data volume.
+
+3. Persistentie:
+
+* Beide containers gebruiken volumes om gegevens persistent op te slaan, zodat data niet verloren gaat bij het herstarten van containers.
+
 ## Stap 3: Docker Compose uitvoeren
 
 Ga terug naar PowerShell en voer de volgende commando's uit om Docker Compose te starten en de containers te draaien:
