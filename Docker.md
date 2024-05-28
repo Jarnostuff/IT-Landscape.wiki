@@ -1,8 +1,4 @@
-# Docker Wiki
-
-Welkom bij de Docker Wiki! Deze pagina biedt een beknopte uitleg over Docker, een krachtige containerplatform voor het ontwikkelen, implementeren en uitvoeren van applicaties.
-
-## Wat is docker?
+# Wat is docker?
 
 Docker is een platform voor het ontwikkelen, implementeren en uitvoeren van applicaties in containers. Containers zijn lichtgewicht, draagbare en zelfstandige uitvoerbare omgevingen die alle benodigde software en bibliotheken bevatten om een applicatie te laten werken, inclusief code, runtime, systeemgereedschappen en systeembibliotheken.
 
