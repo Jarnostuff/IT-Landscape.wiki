@@ -20,10 +20,20 @@ CI/CD is ook belangrijk voor de veiligheid en betrouwbaarheid van software.
 CI/CD kan worden geïmplementeerd door gebruik te maken van verschillende tools en technologieën.
 
 Sommige populaire CI/CD tools zijn:
-* Jenkins 
-* CircleCI
-* Gitlab CI/CD
-* Kubernetes 
-* Azure Pipelines.
+## Jenkins
+Jenkins is een open-source automatiseringsserver voor het bouwen en implementeren van software. Het is een self-hosted oplossing dat gebruikt wordt voor het automatiseren van het bouwen, testen en integreren van code. Het is een populaire keuze voor ontwikkelteams omdat het een groot aantal plugins biedt voor het automatiseren van verschillende stappen in het softwareontwikkelproces.
 
-Het is belangrijk om de juiste tool te kiezen die het beste past bij de behoeften van je organisatie.
+## CircleCI
+CircleCI is een CI/CD-tool die gebruikt wordt voor het automatiseren van het bouwen, testen en implementeren van software. Het is een cloud-based oplossing dat gebruikt wordt voor het automatiseren van het bouwen, testen en integreren van code. Het is een populaire keuze voor ontwikkelteams omdat het een eenvoudige en snelle manier biedt om software te bouwen en te implementeren.
+
+## Gitlab CI/CD
+Gitlab CI/CD is een ingebouwde tool voor CI/CD binnen het Gitlab-platform. Het is een all-in-one DevOps-platform dat gebruikt wordt voor het automatiseren van het bouwen, testen en implementeren van software. Het biedt een breed scala aan functionaliteiten voor het automatiseren van verschillende stappen in het softwareontwikkelproces.
+
+## Kubernetes
+Kubernetes is een containerorkestratieplatform dat gebruikt wordt voor het beheren en schalen van containers. Het is een populaire keuze voor cloud-native ontwikkelteams omdat het een flexibel en schaalbaar systeem biedt voor het beheren van grote hoeveelheden workloads. Het is niet een CI/CD-tool, maar integreert goed met veel CI/CD-workflows.
+
+## Azure Pipelines
+Azure Pipelines is een CI/CD-tool dat gebruikt wordt voor het automatiseren van het bouwen, testen en implementeren van software. Het is een cloud-based oplossing dat gebruikt wordt voor het automatiseren van het bouwen, testen en integreren van code. Het is een populaire keuze voor ontwikkelteams omdat het een eenvoudige en snelle manier biedt om software te bouwen en te implementeren, vooral voor ontwikkelaars die cloud-native applicaties naar Azure willen brengen.
+
+
+> ## **Het is belangrijk om de juiste tool te kiezen die het beste past bij de behoeften van je organisatie.**
