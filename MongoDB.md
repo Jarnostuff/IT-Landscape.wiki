@@ -97,18 +97,62 @@ Dit opent de Mongo shell, waar je MongoDB commando's kunt uitvoeren om de status
 
 De knop ziet er zo uit:
 ***
-![Extenties knop in Visual Studio Code](https://github.com/Jarnostuff/IT-Landscape/blob/main/Extensions.png)
+![Extensies knop in Visual Studio Code](https://github.com/Jarnostuff/IT-Landscape/blob/main/Extensions.png)
 ***
 
-3. Zoek daarna MongoDB op tussen de extenties die je kan toevoegen.
+3. Zoek daarna MongoDB op tussen de extensies die je kan toevoegen.
 ***
 ![MongoDB in VS Code](https://github.com/Jarnostuff/IT-Landscape/blob/main/MongoDBInVSCode.png)
 ***
 
-4. Na het downloaden veschijnt er als alles goed is gegaan een extra icoontje aan de linker kant van het scherm in je Visual Studio Code
+4. Na het downloaden verschijnt er als alles goed is gegaan een extra icoontje aan de linker kant van het scherm in je Visual Studio Code
 ***
 ![MongoDB](https://github.com/Jarnostuff/IT-Landscape/blob/main/MongoDB.png)
 ***
+
+5. Zoek MongoDB op in de zoekbalk vanboven
+***
+![Search MongoDB](https://github.com/Jarnostuff/IT-Landscape/blob/main/MongoDBSearchVSC.png)
+***
+In de volgende afbeelding heb je de opties "Connect" en "Open form". Als je wilt connecteren met een databank moet je "Connect" kiezen. Als je er 1 wilt aanmaken klik dan op "Open form".
+***
+![MongoDB Scherm](https://github.com/Jarnostuff/IT-Landscape/blob/main/MongoDBScreen.png)
+***
+
+**In dit voorbeeld gaan we een databank aanmaken en dan moet je op "Open form" klikken.**
+
+6. Open de Advanced Connection Options
+***
+![NewConnectionMongoDBGeneral](https://github.com/Jarnostuff/IT-Landscape/blob/main/NewConnectionMongoDBGeneral.png)
+***
+
+7. Klik daarna op "Authentication"
+
+8. Geef dan de gegevens in die je had gekozen tijdens het maken van je Docker container, in dit voorbeeld zijn de gegevens:
+* Username = admin
+* Password = password
+
+Het zou er ongeveer zo moeten uitzien dan:
+***
+![NewConnectionMongoDBAuthentication](https://github.com/Jarnostuff/IT-Landscape/blob/main/NewConnectionMongoDBAuthentication.png)
+***
+
+9. Klik daarna op "Save & Connect"
+***
+![SaveAndConnect](https://github.com/Jarnostuff/IT-Landscape/blob/main/SaveAndConnect.png)
+***
+
+10. Open daarna de MongoDB extensie
+***
+![MongoDB](https://github.com/Jarnostuff/IT-Landscape/blob/main/MongoDB.png)
+***
+
+11. Na het openen van de MongoDB extensie zou die kadertje te voorschijn komen met gelijkaardige gegevens
+***
+![MongoDBWindow](https://github.com/Jarnostuff/IT-Landscape/blob/main/MongoDBWindow.png)
+***
+
+**Vanaf hier kan je nu zelf met javascript je SQL database bestanden toevoegen/bijwerken/verwijder**
 
 # Hulpbronnen bij Problemen
 
