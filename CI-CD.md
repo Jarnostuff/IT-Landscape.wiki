@@ -1,1 +1,2 @@
-# CI/CD
+# Wat is CI/CD?
+CI/CD staat voor Continuous Integration/Continuous Delivery of Continuous Deployment. Het is een softwareontwikkelingsproces waarbij gebruik wordt gemaakt van agile ontwikkelingsmethoden om software in regelmatige releases en met een hoge kwaliteit te leveren.
